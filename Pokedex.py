@@ -4,8 +4,8 @@ print(r"""
 ╔══════════════════════════════════════╗
 ║              P O K E D E X           ║
 ╚══════════════════════════════════════╝
+- feito por Kauan Silva, github.com/k-silvax19 -
 """)
-
 pokemons = {
     "bulbasaur": {
         "numero": "#001",
@@ -900,6 +900,12 @@ pokemons = {
         "nome": "Dragonite",
         "especie": "Pokemon Dragao",
         "descricao": "Dragao bondoso e poderoso."
+    },
+    "mew" : {
+        "numero": "#151",
+        "nome": "Mew",
+        "especie": "Pokemon Mistico",
+        "descricao": "Pokemon raro e misterioso."
     },
     "mewtwo": {
         "numero": "#150",
